@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d0e">
+  <title>Book an Appointment | Tigers Touches</title>
+  <link rel="icon" href="assets/tigers-touches-icon.png" type="image/png" sizes="96x96">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="order.css">
+  <script src="motion-browser.js" defer></script>
+  <script src="site-motion.js" defer></script>
+  <script src="booking-data.js" defer></script>
+  <script src="booking.js" defer></script>
+</head>
+<body class="order-page">
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="Tigers Touches home">
+      <img src="assets/tigers-touches-icon.png" alt="" width="40" height="40">
+    </a>
+    <nav class="split-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="detailing.html">Detailing</a>
+      <a href="tints.html">Tints</a>
+      <a href="wraps.html">Wraps</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main class="checkout">
+    <h1>Book an appointment</h1>
+    <p class="demo-note">Demo availability. No appointment is reserved.</p>
+    <form class="checkout-card slot-picker" id="booking-form" action="order.html" method="get">
+      <label for="service">Service</label>
+      <select id="service" name="service" required></select>
+      <fieldset>
+        <legend>Pick a day</legend>
+        <div class="date-strip" id="booking-days"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Pick a start time</legend>
+        <p class="demo-note">Jersey City time (Eastern)</p>
+        <div class="time-grid" id="booking-times"></div>
+      </fieldset>
+      <p id="slot-summary" role="status">Choose a time to continue.</p>
+      <button class="booking" id="continue-booking" type="submit" disabled>Continue to checkout <span aria-hidden="true">→</span></button>
+      <noscript><p class="demo-note">Enable JavaScript to use the demo booking calendar.</p></noscript>
+    </form>
+  </main>
+</body>
+</html>

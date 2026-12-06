@@ -1,0 +1,270 @@
+.order-page {
+  background: var(--black);
+}
+
+.checkout {
+  width: min(100% - 2rem, 32rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 9vh, 5rem);
+}
+
+.order-back,
+.demo-note,
+.checkout-header span,
+.checkout-item p,
+.demo-card,
+.checkout-totals dt,
+#order-status {
+  color: var(--muted);
+}
+
+.order-back:hover {
+  color: var(--orange);
+}
+
+.checkout h1 {
+  margin: 2rem 0 .5rem;
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  letter-spacing: -.055em;
+  line-height: 1.05;
+}
+
+.demo-note {
+  margin: 0 0 1.5rem;
+  line-height: 1.5;
+}
+
+.checkout-card {
+  padding: .65rem;
+  border: 1px solid var(--divider);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+
+.checkout-header,
+.checkout-item,
+.checkout-actions,
+.checkout-totals > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+}
+
+.checkout-header,
+.checkout-actions {
+  padding: .65rem;
+}
+
+.checkout-header h2,
+.checkout-item h3 {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.checkout-header span,
+.demo-card,
+.checkout-item p {
+  font-size: .875rem;
+}
+
+.checkout-summary {
+  padding: 1rem;
+  border: 1px solid var(--divider);
+  border-radius: .9rem;
+  background: var(--black);
+}
+
+.checkout-item,
+.checkout-actions {
+  flex-wrap: wrap;
+}
+
+.checkout-item p {
+  margin: .3rem 0 0;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.stepper button {
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  color: var(--white);
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: .6rem;
+  font: inherit;
+}
+
+.checkout button {
+  cursor: pointer;
+}
+
+.checkout button:disabled {
+  cursor: default;
+  opacity: .55;
+}
+
+.checkout button:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
+}
+
+.checkout .booking {
+  border: 0;
+  font: inherit;
+  font-weight: 750;
+}
+
+.checkout-totals {
+  margin: 1rem 0 0;
+  border-top: 1px dashed var(--divider);
+  padding-top: .55rem;
+}
+
+.checkout-totals > div {
+  padding-block: .4rem;
+}
+
+.checkout-totals dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.checkout-totals .checkout-total {
+  margin-top: .4rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--divider);
+  font-weight: 750;
+}
+
+.checkout-total dt {
+  color: var(--white);
+}
+
+#order-status:empty {
+  margin: 0;
+}
+
+.receipt {
+  padding: 1.25rem;
+}
+
+.receipt h2 {
+  margin: .75rem 0 0;
+  font-size: 1.6rem;
+}
+
+.receipt-check {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--black);
+  font-weight: 750;
+}
+
+.receipt .booking {
+  margin-top: 1.25rem;
+}
+
+#merchant {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.slot-picker {
+  padding: 1rem;
+}
+
+.slot-picker > label,
+.slot-picker legend {
+  font-weight: 700;
+}
+
+.slot-picker select {
+  display: block;
+  width: 100%;
+  margin-top: .5rem;
+  padding: .75rem;
+  border: 1px solid var(--divider);
+  border-radius: .65rem;
+  background: var(--black);
+  color: var(--white);
+  font: inherit;
+}
+
+.slot-picker fieldset {
+  min-width: 0;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.slot-picker fieldset .demo-note {
+  margin: .25rem 0 .5rem;
+  font-size: .875rem;
+}
+
+.date-strip,
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
+  gap: .45rem;
+  margin-top: .5rem;
+}
+
+.slot-picker fieldset label {
+  position: relative;
+  cursor: pointer;
+}
+
+.slot-picker input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.slot-picker label span {
+  display: grid;
+  min-height: 2.75rem;
+  place-items: center;
+  padding: .4rem;
+  border: 1px solid var(--divider);
+  border-radius: .65rem;
+  text-align: center;
+  font-size: .875rem;
+}
+
+.slot-picker label:hover span {
+  border-color: var(--orange);
+}
+
+.slot-picker input:checked + span {
+  border-color: var(--orange);
+  background: var(--orange);
+  color: var(--black);
+  font-weight: 700;
+}
+
+.slot-picker input:focus-visible + span,
+.slot-picker select:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+#slot-summary {
+  color: var(--muted);
+}

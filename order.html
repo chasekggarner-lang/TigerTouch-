@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d0e">
+  <title>Order Demo | Tigers Touches</title>
+  <link rel="icon" href="assets/tigers-touches-icon.png" type="image/png" sizes="96x96">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="order.css">
+  <script src="motion-browser.js" defer></script>
+  <script src="site-motion.js" defer></script>
+  <script src="booking-data.js" defer></script>
+  <script src="order.js" defer></script>
+</head>
+<body class="order-page">
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="Tigers Touches home">
+      <img src="assets/tigers-touches-icon.png" alt="" width="40" height="40">
+    </a>
+    <nav class="split-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="detailing.html">Detailing</a>
+      <a href="tints.html">Tints</a>
+      <a href="wraps.html">Wraps</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main class="checkout">
+    <a class="order-back" id="edit-booking" href="booking.html">← Change appointment</a>
+    <h1>Review your order</h1>
+    <p class="demo-note">Demo checkout. No payment or appointment is submitted.</p>
+
+    <!-- Checkout flow adapted from Kokonut UI's AI Checkout (MIT). -->
+    <section id="review" class="checkout-card" hidden aria-labelledby="merchant">
+      <header class="checkout-header">
+        <h2 id="merchant">
+          <img src="assets/tigers-touches-icon.png" alt="" width="28" height="28">
+          Tigers Touches
+        </h2>
+        <span>Demo order</span>
+      </header>
+      <div class="checkout-summary">
+        <div class="checkout-item">
+          <div>
+            <h3 id="order-service"></h3>
+            <p id="order-appointment"></p>
+          </div>
+        </div>
+        <dl class="checkout-totals">
+          <div class="checkout-total"><dt>Total</dt><dd id="total"></dd></div>
+        </dl>
+      </div>
+      <div class="checkout-actions">
+        <span class="demo-card" id="demo-card">Demo card ···· 4242</span>
+        <button type="button" class="booking" id="pay" disabled>Confirm demo appointment</button>
+      </div>
+    </section>
+
+    <p id="order-status" role="status"></p>
+    <noscript><p class="demo-note">Enable JavaScript to try the checkout demo.</p></noscript>
+
+    <section id="receipt" class="checkout-card receipt" aria-labelledby="receipt-title" hidden>
+      <span class="receipt-check" aria-hidden="true">✓</span>
+      <h2 id="receipt-title" tabindex="-1">Demo order complete</h2>
+      <dl class="checkout-totals">
+        <div><dt>Reference</dt><dd>DEMO-7F2K</dd></div>
+        <div><dt>Service</dt><dd id="receipt-service"></dd></div>
+        <div><dt>Appointment</dt><dd id="receipt-appointment"></dd></div>
+        <div class="checkout-total"><dt>Simulated total</dt><dd id="receipt-total"></dd></div>
+      </dl>
+      <button type="button" class="booking" id="restart">Try another order</button>
+    </section>
+  </main>
+</body>
+</html>
